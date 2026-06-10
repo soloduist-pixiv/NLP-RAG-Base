@@ -1,0 +1,72 @@
+[
+  {
+    "difficulty": "beginner",
+    "grammar_point": "一般现在时 - 爱好表达",
+    "chinese": "我喜欢在周末看书。",
+    "english": "I like reading books on weekends.",
+    "keywords": ["hobby", "present simple", "weekend"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "一般过去时 - 日常活动",
+    "chinese": "我昨天和朋友们去了电影院。",
+    "english": "I went to the cinema with my friends yesterday.",
+    "keywords": ["past simple", "cinema", "daily activity"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "一般将来时 - 计划",
+    "chinese": "下周我要去北京出差。",
+    "english": "I am going to Beijing on a business trip next week.",
+    "keywords": ["future", "business trip", "be going to"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "There be 句型",
+    "chinese": "桌子上有一本书和两支笔。",
+    "english": "There is a book and two pens on the desk.",
+    "keywords": ["there be", "preposition", "objects"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "现在进行时",
+    "chinese": "她正在厨房里做晚饭。",
+    "english": "She is cooking dinner in the kitchen.",
+    "keywords": ["present continuous", "cooking", "kitchen"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "形容词比较级",
+    "chinese": "今天比昨天冷得多。",
+    "english": "Today is much colder than yesterday.",
+    "keywords": ["comparative", "weather", "much + comparative"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "情态动词 can",
+    "chinese": "他会说三种语言。",
+    "english": "He can speak three languages.",
+    "keywords": ["can", "ability", "languages"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "频率副词",
+    "chinese": "我通常早上七点起床。",
+    "english": "I usually get up at seven in the morning.",
+    "keywords": ["adverb of frequency", "usually", "daily routine"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "祈使句",
+    "chinese": "请在这里签上你的名字。",
+    "english": "Please sign your name here.",
+    "keywords": ["imperative", "please", "instruction"]
+  },
+  {
+    "difficulty": "beginner",
+    "grammar_point": "Wh-疑问句",
+    "chinese": "你最喜欢的颜色是什么？",
+    "english": "What is your favorite color?",
+    "keywords": ["wh-question", "favorite", "question form"]
+  }
+]

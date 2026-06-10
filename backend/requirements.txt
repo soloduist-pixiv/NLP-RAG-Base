@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+websockets>=12.0
+transformers>=4.57
+torch>=2.6
+snownlp>=0.12
+jieba>=0.42
+faiss-cpu>=1.7
+peft>=0.15
+# llama-cpp-python>=0.2.75  # Disabled: no cp314 wheels + no MSVC on Windows. Using HF Transformers backend instead.
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langgraph>=0.0.60

@@ -1,0 +1,32 @@
+# ─── 模型权重 ───
+Qwen3.5-2B/
+jina-embeddings-v5-text-nano/
+llama.cpp/
+
+# ─── 前端 ───
+frontend/node_modules/
+frontend/dist/
+
+# ─── Python ───
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# ─── 用户数据 ───
+backend/data/conversations/
+backend/data/notes/*.pdf
+backend/rag/faiss_index
+backend/rag/faiss_index.meta.json
+frontend/src/assets/
+
+# ─── 工具配置 ───
+.antigravitycli/
+.claude/
+
+# ─── IDE / OS ───
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

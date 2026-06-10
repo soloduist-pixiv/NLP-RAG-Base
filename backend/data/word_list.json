@@ -1,0 +1,752 @@
+{
+  "words": [
+    {
+      "en": "suboptimal",
+      "zh": "次优的"
+    },
+    {
+      "en": "subrange",
+      "zh": "子范围"
+    },
+    {
+      "en": "spray",
+      "zh": "喷洒"
+    },
+    {
+      "en": "spoil",
+      "zh": "剧透；宠坏"
+    },
+    {
+      "en": "toss",
+      "zh": "抛出"
+    },
+    {
+      "en": "synonym",
+      "zh": "同义词"
+    },
+    {
+      "en": "underneath",
+      "zh": "在……之下"
+    },
+    {
+      "en": "outperform",
+      "zh": "表现优异"
+    },
+    {
+      "en": "pragmatically",
+      "zh": "务实地"
+    },
+    {
+      "en": "fluctuate",
+      "zh": "波动"
+    },
+    {
+      "en": "fraudulent",
+      "zh": "欺诈的"
+    },
+    {
+      "en": "conflate",
+      "zh": "混淆"
+    },
+    {
+      "en": "diverge",
+      "zh": "分歧；偏离"
+    },
+    {
+      "en": "oscillate",
+      "zh": "震荡"
+    },
+    {
+      "en": "variant",
+      "zh": "变体"
+    },
+    {
+      "en": "pitfall",
+      "zh": "陷阱；隐患"
+    },
+    {
+      "en": "incorporate",
+      "zh": "包含；纳入"
+    },
+    {
+      "en": "intuit",
+      "zh": "凭直觉知道"
+    },
+    {
+      "en": "treaty",
+      "zh": "条约"
+    },
+    {
+      "en": "dense",
+      "zh": "稠密的"
+    },
+    {
+      "en": "brainstorm",
+      "zh": "头脑风暴"
+    },
+    {
+      "en": "dune",
+      "zh": "沙丘"
+    },
+    {
+      "en": "prevalence",
+      "zh": "患病率；流行度"
+    },
+    {
+      "en": "blob",
+      "zh": "斑点；一团"
+    },
+    {
+      "en": "reciprocal",
+      "zh": "互惠的；相互的"
+    },
+    {
+      "en": "conform",
+      "zh": "符合；遵守"
+    },
+    {
+      "en": "numerical",
+      "zh": "数值的"
+    },
+    {
+      "en": "orchard",
+      "zh": "果园"
+    },
+    {
+      "en": "salvageable",
+      "zh": "可挽救的"
+    },
+    {
+      "en": "omitted",
+      "zh": "省略的"
+    },
+    {
+      "en": "analogous",
+      "zh": "类似的"
+    },
+    {
+      "en": "prioritize",
+      "zh": "优先考虑"
+    },
+    {
+      "en": "vague",
+      "zh": "模糊的"
+    },
+    {
+      "en": "purge",
+      "zh": "清除"
+    },
+    {
+      "en": "coupons",
+      "zh": "优惠券"
+    },
+    {
+      "en": "diagnosis",
+      "zh": "诊断"
+    },
+    {
+      "en": "geometric",
+      "zh": "几何的"
+    },
+    {
+      "en": "inversely",
+      "zh": "反之亦然；成反比地"
+    },
+    {
+      "en": "rectify",
+      "zh": "纠正"
+    },
+    {
+      "en": "hardware",
+      "zh": "硬件"
+    },
+    {
+      "en": "arguably",
+      "zh": "可以说；按理说"
+    },
+    {
+      "en": "plausible",
+      "zh": "合情合理的"
+    },
+    {
+      "en": "bidirectional",
+      "zh": "双向的"
+    },
+    {
+      "en": "populated",
+      "zh": "有人居住的"
+    },
+    {
+      "en": "intensive",
+      "zh": "密集的；深入的"
+    },
+    {
+      "en": "peculiarity",
+      "zh": "特点；怪异之处"
+    },
+    {
+      "en": "swerve",
+      "zh": "急转弯"
+    },
+    {
+      "en": "globular",
+      "zh": "球形的"
+    },
+    {
+      "en": "meteor",
+      "zh": "流星"
+    },
+    {
+      "en": "endorphin",
+      "zh": "内啡肽"
+    },
+    {
+      "en": "abide",
+      "zh": "忍受；遵守"
+    },
+    {
+      "en": "ambiguous",
+      "zh": "模棱两可的"
+    },
+    {
+      "en": "appropriate",
+      "zh": "合适的；挪用"
+    },
+    {
+      "en": "assess",
+      "zh": "评估；评定"
+    },
+    {
+      "en": "bias",
+      "zh": "偏见；偏向"
+    },
+    {
+      "en": "coherent",
+      "zh": "连贯的；一致的"
+    },
+    {
+      "en": "compensate",
+      "zh": "补偿；弥补"
+    },
+    {
+      "en": "contradict",
+      "zh": "反驳；相矛盾"
+    },
+    {
+      "en": "crisis",
+      "zh": "危机；紧要关头"
+    },
+    {
+      "en": "degrade",
+      "zh": "降级；退化"
+    },
+    {
+      "en": "dilemma",
+      "zh": "困境；进退两难"
+    },
+    {
+      "en": "distinguish",
+      "zh": "区分；辨别"
+    },
+    {
+      "en": "endeavor",
+      "zh": "努力；尝试"
+    },
+    {
+      "en": "eternal",
+      "zh": "永恒的；永久的"
+    },
+    {
+      "en": "exemplify",
+      "zh": "例证；举例说明"
+    },
+    {
+      "en": "fragile",
+      "zh": "脆弱的；易碎的"
+    },
+    {
+      "en": "heterogeneous",
+      "zh": "异质的；由不同成分组成的"
+    },
+    {
+      "en": "homogeneous",
+      "zh": "同质的；均匀的"
+    },
+    {
+      "en": "impair",
+      "zh": "损害；削弱"
+    },
+    {
+      "en": "inherent",
+      "zh": "固有的；内在的"
+    },
+    {
+      "en": "abnegation",
+      "zh": "放弃；克制"
+    },
+    {
+      "en": "anachronism",
+      "zh": "时代错误；不合时宜的人/物"
+    },
+    {
+      "en": "apoplectic",
+      "zh": "暴怒的；中风的"
+    },
+    {
+      "en": "assuage",
+      "zh": "缓和；平息"
+    },
+    {
+      "en": "capricious",
+      "zh": "反复无常的；任性的"
+    },
+    {
+      "en": "chicanery",
+      "zh": "欺诈；诡计"
+    },
+    {
+      "en": "cogent",
+      "zh": "有说服力的；令人信服的"
+    },
+    {
+      "en": "convoluted",
+      "zh": "复杂的；费解的"
+    },
+    {
+      "en": "debilitate",
+      "zh": "使虚弱；削弱"
+    },
+    {
+      "en": "denigrate",
+      "zh": "诋毁；贬低"
+    },
+    {
+      "en": "desuetude",
+      "zh": "废弃；不用"
+    },
+    {
+      "en": "disinterested",
+      "zh": "公正的；无私的（非“不感兴趣的”）"
+    },
+    {
+      "en": "eleemosynary",
+      "zh": "慈善的；依赖救济的"
+    },
+    {
+      "en": "encomium",
+      "zh": "赞辞；高度赞扬"
+    },
+    {
+      "en": "equivocate",
+      "zh": "含糊其词；支吾"
+    },
+    {
+      "en": "exculpate",
+      "zh": "开脱；证明无罪"
+    },
+    {
+      "en": "fastidious",
+      "zh": "挑剔的；苛求的"
+    },
+    {
+      "en": "gainsay",
+      "zh": "否认；反驳"
+    },
+    {
+      "en": "iconoclast",
+      "zh": "反传统者；打破旧习的人"
+    },
+    {
+      "en": "inchoate",
+      "zh": "初期的；未成形的"
+    },
+    {
+      "en": "insouciant",
+      "zh": "漫不经心的；无忧无虑的"
+    },
+    {
+      "en": "lambaste",
+      "zh": "痛斥；鞭笞"
+    },
+    {
+      "en": "limpid",
+      "zh": "清澈的；清晰的"
+    },
+    {
+      "en": "pernicious",
+      "zh": "有害的；恶性的"
+    },
+    {
+      "en": "perspicacious",
+      "zh": "敏锐的；有洞察力的"
+    },
+    {
+      "en": "paramount",
+      "zh": "至上的；最重要的"
+    },
+    {
+      "en": "ubiquitous",
+      "zh": "普遍存在的；无处不在的"
+    },
+    {
+      "en": "exacerbate",
+      "zh": "加剧；恶化"
+    },
+    {
+      "en": "alleviate",
+      "zh": "缓解；减轻"
+    },
+    {
+      "en": "detrimental",
+      "zh": "有害的；不利的"
+    },
+    {
+      "en": "indispensable",
+      "zh": "不可或缺的"
+    },
+    {
+      "en": "permeate",
+      "zh": "渗透；弥漫"
+    },
+    {
+      "en": "nuance",
+      "zh": "细微差别"
+    },
+    {
+      "en": "negligible",
+      "zh": "微不足道的"
+    },
+    {
+      "en": "catalyst",
+      "zh": "催化剂；促使变化的因素"
+    },
+    {
+      "en": "ambiguous",
+      "zh": "模棱两可的"
+    },
+    {
+      "en": "coherent",
+      "zh": "连贯的；条理清楚的"
+    },
+    {
+      "en": "contingent",
+      "zh": "依情况而定的；偶然的"
+    },
+    {
+      "en": "divergent",
+      "zh": "分歧的；发散的"
+    },
+    {
+      "en": "empirical",
+      "zh": "经验主义的；实证的"
+    },
+    {
+      "en": "entail",
+      "zh": "牵涉；需要"
+    },
+    {
+      "en": "ephemeral",
+      "zh": "短暂的；朝生暮死的"
+    },
+    {
+      "en": "erratic",
+      "zh": "不稳定的；古怪的"
+    },
+    {
+      "en": "esoteric",
+      "zh": "深奥难懂的；只有内行才懂的"
+    },
+    {
+      "en": "fathom",
+      "zh": "理解透彻；看穿"
+    },
+    {
+      "en": "articulate",
+      "zh": "清晰表达；口齿伶俐的"
+    },
+    {
+      "en": "concede",
+      "zh": "承认（让步）；勉强承认"
+    },
+    {
+      "en": "dichotomy",
+      "zh": "二分法；截然对立"
+    },
+    {
+      "en": "elucidate",
+      "zh": "阐明；解释清楚"
+    },
+    {
+      "en": "fortuitous",
+      "zh": "偶然的；幸运的"
+    },
+    {
+      "en": "gregarious",
+      "zh": "合群的；爱社交的"
+    },
+    {
+      "en": "hitherto",
+      "zh": "迄今；到目前为止"
+    },
+    {
+      "en": "juxtapose",
+      "zh": "并列；并置"
+    },
+    {
+      "en": "laconic",
+      "zh": "简洁的；精炼的"
+    },
+    {
+      "en": "marginalize",
+      "zh": "边缘化；使不重要"
+    },
+    {
+      "en": "nonetheless",
+      "zh": "尽管如此"
+    },
+    {
+      "en": "obfuscate",
+      "zh": "使模糊；混淆"
+    },
+    {
+      "en": "pedantic",
+      "zh": "迂腐的；卖弄学问的"
+    },
+    {
+      "en": "quintessential",
+      "zh": "典型的；精髓的"
+    },
+    {
+      "en": "reiterate",
+      "zh": "反复说；重申"
+    },
+    {
+      "en": "salient",
+      "zh": "显著的；突出的"
+    },
+    {
+      "en": "tantamount",
+      "zh": "相当于；等于"
+    },
+    {
+      "en": "unequivocal",
+      "zh": "毫不含糊的；明确的"
+    },
+    {
+      "en": "vacillate",
+      "zh": "犹豫不决；摇摆不定"
+    },
+    {
+      "en": "wary",
+      "zh": "谨慎的；警惕的"
+    },
+    {
+      "en": "zealous",
+      "zh": "热情的；狂热的"
+    },
+    {
+      "en": "ameliorate",
+      "zh": "改善；改良"
+    },
+    {
+      "en": "circumvent",
+      "zh": "规避；绕过"
+    },
+    {
+      "en": "corroborate",
+      "zh": "证实；确证"
+    },
+    {
+      "en": "delineate",
+      "zh": "描绘；勾画"
+    },
+    {
+      "en": "discrepancy",
+      "zh": "差异；不一致"
+    },
+    {
+      "en": "disparate",
+      "zh": "迥然不同的；异类的"
+    },
+    {
+      "en": "disseminate",
+      "zh": "传播；散布"
+    },
+    {
+      "en": "efficacious",
+      "zh": "有效的；灵验的"
+    },
+    {
+      "en": "equivocal",
+      "zh": "含糊的；模棱两可的"
+    },
+    {
+      "en": "erroneous",
+      "zh": "错误的；不正确的"
+    },
+    {
+      "en": "eschew",
+      "zh": "避免；避开"
+    },
+    {
+      "en": "exculpate",
+      "zh": "为……开脱；证明无罪"
+    },
+    {
+      "en": "extrapolate",
+      "zh": "外推；推断"
+    },
+    {
+      "en": "facetious",
+      "zh": "轻浮的；乱开玩笑的"
+    },
+    {
+      "en": "fallacious",
+      "zh": "谬误的；欺骗性的"
+    },
+    {
+      "en": "fervent",
+      "zh": "热情的；强烈的"
+    },
+    {
+      "en": "germane",
+      "zh": "相关的；恰当的"
+    },
+    {
+      "en": "haphazard",
+      "zh": "随意的；无计划的"
+    },
+    {
+      "en": "impetus",
+      "zh": "动力；推动力"
+    },
+    {
+      "en": "incontrovertible",
+      "zh": "无可辩驳的；确凿的"
+    },
+    {
+      "en": "indolent",
+      "zh": "懒惰的；不活跃的"
+    },
+    {
+      "en": "infer",
+      "zh": "推断；推测"
+    },
+    {
+      "en": "innocuous",
+      "zh": "无害的；无关痛痒的"
+    },
+    {
+      "en": "intransigent",
+      "zh": "不妥协的；固执的"
+    },
+    {
+      "en": "jettison",
+      "zh": "抛弃；丢弃"
+    },
+    {
+      "en": "laud",
+      "zh": "赞美；称赞"
+    },
+    {
+      "en": "malleable",
+      "zh": "可塑的；易受影响的"
+    },
+    {
+      "en": "mitigate",
+      "zh": "减轻；缓和"
+    },
+    {
+      "en": "nebulous",
+      "zh": "模糊的；星云状的"
+    },
+    {
+      "en": "obdurate",
+      "zh": "顽固的；执拗的"
+    },
+    {
+      "en": "obsequious",
+      "zh": "谄媚的；奉承的"
+    },
+    {
+      "en": "pragmatic",
+      "zh": "务实的；实用的"
+    },
+    {
+      "en": "precipitate",
+      "zh": "促成；使突然发生；鲁莽的"
+    },
+    {
+      "en": "prosaic",
+      "zh": "平淡的；乏味的"
+    },
+    {
+      "en": "quandary",
+      "zh": "困惑；进退两难"
+    },
+    {
+      "en": "recalcitrant",
+      "zh": "反抗的；顽抗的"
+    },
+    {
+      "en": "sanction",
+      "zh": "制裁；批准（注意反义用法）"
+    },
+    {
+      "en": "specious",
+      "zh": "似是而非的；华而不实的"
+    },
+    {
+      "en": "stymie",
+      "zh": "阻碍；妨碍"
+    },
+    {
+      "en": "sycophant",
+      "zh": "马屁精；奉承者"
+    },
+    {
+      "en": "tacit",
+      "zh": "心照不宣的；默许的"
+    },
+    {
+      "en": "tenuous",
+      "zh": "脆弱的；纤细的；牵强的"
+    },
+    {
+      "en": "ubiquity",
+      "zh": "普遍存在；无处不在"
+    },
+    {
+      "en": "untenable",
+      "zh": "站不住脚的；不堪一击的"
+    },
+    {
+      "en": "vacuous",
+      "zh": "空洞的；无意义的"
+    },
+    {
+      "en": "veracious",
+      "zh": "诚实的；真实的"
+    },
+    {
+      "en": "viable",
+      "zh": "可行的；能存活的"
+    },
+    {
+      "en": "volatile",
+      "zh": "易变的；动荡不定的"
+    },
+    {
+      "en": "wanton",
+      "zh": "恶意的；放纵的；无节制的"
+    },
+    {
+      "en": "winnow",
+      "zh": "筛选；扬谷"
+    },
+    {
+      "en": "testword",
+      "zh": "test"
+    }
+  ]
+}

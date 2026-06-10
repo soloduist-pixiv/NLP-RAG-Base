@@ -1,0 +1,92 @@
+[
+  {
+    "difficulty": "beginner",
+    "type": "记叙文",
+    "topic": "Write about a memorable day.",
+    "word_count": "80-120",
+    "essay": "The most memorable day of my life was my first day at university. I woke up very early because I was so excited. When I arrived at the campus, I saw many new students like me. The buildings were huge and beautiful. I met my roommate, a friendly girl from another city. We talked for hours and became good friends quickly. In the evening, there was a welcome party for freshmen. I felt a little nervous but also very happy. That day taught me that new beginnings can be scary but also wonderful.",
+    "highlights": ["时间顺序清晰", "情感描写自然", "结尾有感悟"],
+    "issues": ["部分句子偏短可合并", "可增加更多感官细节"],
+    "score": {"content": 3, "grammar": 3, "vocabulary": 1.5, "mechanics": 1}
+  },
+  {
+    "difficulty": "beginner",
+    "type": "描述文",
+    "topic": "Describe your favorite place in your hometown.",
+    "word_count": "80-120",
+    "essay": "My favorite place in my hometown is the small park near my house. It is not very big, but it is very beautiful. There are many trees and flowers in the park. In spring, the cherry blossoms turn the whole park pink. There is also a small lake where ducks swim. I often go there after school to relax. I like to sit on the bench under the big tree and read a book. The air is fresh and the birds sing sweetly. This park is special to me because it gives me peace when I feel stressed.",
+    "highlights": ["空间描写有序", "感官细节丰富(视觉/听觉)", "情感关联自然"],
+    "issues": ["there are/there is 重复较多", "可增加一个具体小故事"],
+    "score": {"content": 3, "grammar": 2.5, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "beginner",
+    "type": "书信/邮件",
+    "topic": "Write an email inviting a friend to your birthday party.",
+    "word_count": "60-100",
+    "essay": "Dear Sarah,\n\nHow are you? I hope you are doing well. I am writing to invite you to my birthday party next Saturday. The party will be at my house, starting at 2 p.m. We will have cake, play games, and watch a movie together. Some of our classmates will also come. It will be a lot of fun! Please let me know if you can make it. I really hope you can come!\n\nBest wishes,\nLily",
+    "highlights": ["邮件格式正确", "语气友好自然", "信息完整(时间/地点/活动)"],
+    "issues": ["可以用更多样的句式", "结尾可增加一个warm touch"],
+    "score": {"content": 3, "grammar": 3, "vocabulary": 1.5, "mechanics": 1}
+  },
+  {
+    "difficulty": "intermediate",
+    "type": "议论文",
+    "topic": "Do you agree that social media does more harm than good?",
+    "word_count": "120-200",
+    "essay": "Social media has become an important part of our lives, but whether it does more harm than good is a complex question. In my opinion, the answer depends on how we use it.\n\nOn the positive side, social media helps us stay connected with friends and family who live far away. It also provides a platform for sharing ideas and learning new things. Many people have found job opportunities and built businesses through social media.\n\nHowever, there are also serious drawbacks. Spending too much time on social media can lead to addiction and anxiety. Many people compare themselves to others online and feel inadequate. Moreover, fake news spreads quickly on these platforms, causing misunderstandings and conflicts.\n\nIn conclusion, I believe social media is a tool, not inherently good or bad. The key is to use it wisely and in moderation. Parents and schools should teach young people how to navigate social media responsibly.",
+    "highlights": ["结构完整(正反+结论)", "过渡词使用恰当", "论点有具体例证支持"],
+    "issues": ["优缺点比例可更均衡", "结论段可更有利"],
+    "score": {"content": 3.5, "grammar": 2.5, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "intermediate",
+    "type": "议论文",
+    "topic": "Should students wear uniforms? Give your opinion.",
+    "word_count": "100-150",
+    "essay": "School uniforms have been a topic of debate for many years. While some students dislike wearing the same clothes every day, I believe uniforms bring more benefits than problems.\n\nFirst, uniforms create a sense of equality among students. When everyone wears the same clothes, there is less pressure to wear expensive brands. This helps reduce bullying based on appearance. Second, uniforms save time in the morning because students do not need to decide what to wear. Third, uniforms give students a sense of belonging to their school community.\n\nOn the other hand, some argue that uniforms limit self-expression. I understand this point, but I think students can express themselves through other ways, such as art, music, and sports.\n\nTo sum up, I support school uniforms because they promote equality, save time, and build school spirit.",
+    "highlights": ["三段论结构清晰", "反方观点有回应", "first/second/third 分点明确"],
+    "issues": ["每个论点可以多展开一两句", "有些正式但少了点个人风格"],
+    "score": {"content": 3.5, "grammar": 3, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "intermediate",
+    "type": "图表描述",
+    "topic": "Describe the trends shown in the chart about smartphone usage.",
+    "word_count": "120-150",
+    "essay": "The line graph shows the changes in smartphone usage among three age groups from 2015 to 2025.\n\nOverall, smartphone usage increased significantly across all age groups during this period. The 18-30 age group had the highest percentage throughout, rising from 75% in 2015 to 95% in 2025. The 31-50 age group showed the most dramatic growth, jumping from 45% to 85% over the ten-year period. The 51+ age group started at only 20% but more than tripled to reach 65% by 2025.\n\nIt is interesting to note that the gap between age groups has narrowed. In 2015, there was a 55% difference between the highest and lowest groups. By 2025, this gap had shrunk to 30%. This suggests that smartphones have become essential for people of all ages.\n\nIn conclusion, smartphone usage has grown across all age groups, with older adults showing the fastest adoption rate.",
+    "highlights": ["数据描述准确", "趋势分析到位", "overall/in conclusion 结构完整"],
+    "issues": ["可增加 more than doubled 等数据描述多样表达", "段间过渡可更流畅"],
+    "score": {"content": 3.5, "grammar": 2.5, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "advanced",
+    "type": "议论文",
+    "topic": "Is artificial intelligence a threat or an opportunity for human employment?",
+    "word_count": "150-300",
+    "essay": "The rapid advancement of artificial intelligence has sparked intense debate about its impact on the job market. While some view AI as an existential threat to human employment, I believe it represents both a challenge and a profound opportunity — and the outcome depends largely on how we respond.\n\nUndeniably, AI will displace certain types of jobs. Routine and repetitive tasks, from data entry to basic customer service, are increasingly being automated. A 2023 McKinsey report estimated that up to 30% of current work activities could be automated by 2030. This is a legitimate concern, particularly for workers in manufacturing and administrative roles who may find their skills becoming obsolete.\n\nHowever, history suggests that technological revolutions ultimately create more jobs than they destroy. The Industrial Revolution eliminated many agricultural and craft jobs, but it gave birth to entirely new industries — railways, factories, and modern corporations. Similarly, AI is creating demand for new roles: machine learning engineers, data ethicists, AI trainers, and human-AI interaction designers. These positions did not exist a decade ago.\n\nMore importantly, AI has the potential to augment rather than replace human workers. Doctors using AI diagnostic tools can make more accurate decisions. Teachers with AI assistants can provide more personalized attention to students. The key is not to compete with AI at tasks it excels at, but to leverage it to enhance our uniquely human capabilities: creativity, empathy, and critical thinking.\n\nIn conclusion, AI is neither a pure threat nor a guaranteed opportunity — it is a powerful force that will reshape employment. The crucial question is whether we invest in education and retraining to prepare workers for this transition. Those who adapt will find AI to be an invaluable ally; those who resist may indeed be left behind.",
+    "highlights": ["论点层次分明(威胁→机会→人机协作→结论)", "引用了McKinsey数据增强说服力", "历史类比(工业革命)增强论证深度", "词汇丰富多样"],
+    "issues": ["可增加一个具体案例", "部分句子偏长可拆分"],
+    "score": {"content": 4, "grammar": 3, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "advanced",
+    "type": "观点阐述",
+    "topic": "What makes a good leader? Discuss with examples.",
+    "word_count": "150-250",
+    "essay": "Leadership is one of the most discussed yet least understood concepts in human society. While many associate leadership with authority and charisma, I believe a truly good leader is defined by three qualities: vision, empathy, and integrity.\n\nVision is what separates a leader from a manager. A manager ensures things run smoothly; a leader asks where we should be heading. Consider Steve Jobs, who did not just improve existing technology but envisioned products that people did not even know they wanted. His famous quote, \"People don't know what they want until you show it to them,\" captures the essence of visionary leadership. Without a compelling vision, even the most efficient team will lack direction.\n\nEmpathy, however, is what transforms vision from a solo dream into a collective mission. A leader who cannot understand the fears, motivations, and aspirations of their team will struggle to inspire genuine commitment. Jacinda Ardern, New Zealand's former prime minister, demonstrated this during the Christchurch mosque attacks in 2019. Her response was not merely political — it was deeply human. She wore a hijab, embraced victims' families, and spoke with a compassion that united a grieving nation.\n\nIntegrity is the foundation upon which lasting leadership is built. Without it, vision becomes manipulation and empathy becomes performance. Nelson Mandela spent 27 years in prison and emerged not with bitterness but with a commitment to reconciliation. His integrity earned him the trust of both black and white South Africans, enabling him to lead a peaceful transition that many thought impossible.\n\nIn conclusion, vision provides the direction, empathy builds the connection, and integrity earns the trust. A leader with all three can move mountains; a leader lacking any one of them will eventually stumble.",
+    "highlights": ["三要素结构巧妙(vision/empathy/integrity)", "三个例子(Jobs/Ardern/Mandela)具体有力", "句式多样，过渡自然", "结尾有力回扣三要素"],
+    "issues": ["intro段可更简洁", "每个例子的分析可再深入一两句"],
+    "score": {"content": 4, "grammar": 3, "vocabulary": 2, "mechanics": 1}
+  },
+  {
+    "difficulty": "advanced",
+    "type": "议论文",
+    "topic": "Should governments invest more in space exploration or solving problems on Earth?",
+    "word_count": "200-300",
+    "essay": "When millions still lack access to clean water and healthcare, the billions spent on sending rockets into space can seem like a profound misallocation of resources. However, I would argue that framing this as an either-or choice represents a false dichotomy — space exploration and solving Earth's problems are not competing priorities but complementary endeavors.\n\nCritics of space spending have a compelling point. The $20 billion annual budget of NASA could, in theory, feed every hungry person on the planet several times over. Climate change, poverty, and disease are urgent crises that demand immediate attention. From this perspective, every dollar spent on Mars rovers is a dollar not spent on saving lives today.\n\nYet this argument overlooks a crucial fact: space exploration has consistently produced technologies that directly benefit life on Earth. GPS navigation, weather forecasting, water purification systems, and memory foam mattresses all originated from space research. More critically, satellite technology is now indispensable for monitoring climate change, tracking deforestation, and coordinating disaster response. The very tools we use to understand Earth's problems often come from space programs.\n\nFurthermore, the dichotomy ignores how government budgets actually work. The total global space spending is approximately $100 billion annually — less than 2% of what governments spend on military expenditures. The real question is not whether to cut space funding for Earth's problems, but whether we are allocating resources wisely across all priorities.\n\nThat said, I am not arguing for unlimited space budgets. Space agencies should prioritize missions with clear scientific and practical value. The quest for knowledge about our universe is a noble human endeavor, but it should not come at the expense of basic human dignity on Earth. The goal should be a balanced portfolio: invest in space technology that yields Earth-based benefits while directly addressing the most urgent humanitarian needs.\n\nIn conclusion, we should do both — and we can. The challenge is not choosing between looking up at the stars and looking after our planet, but finding the wisdom to do both in the right proportions.",
+    "highlights": ["辩证立场精准(framework shift from either-or to both-and)", "数据支撑(2%对比军事支出)", "具体例证(GPS/卫星/水净化)", "反驳段处理强势", "结论既有力又不偏激"],
+    "issues": ["NASA预算数字是近似值，严格论文需加引用", "可补充一个发展中国家的视角"],
+    "score": {"content": 4, "grammar": 3, "vocabulary": 2, "mechanics": 1}
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "让步状语从句",
+    "chinese": "尽管下雨了，他还是决定出门散步。",
+    "english": "Although it was raining, he still decided to go out for a walk.",
+    "keywords": ["concession", "although", "past continuous"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "虚拟语气 - 与现在事实相反",
+    "chinese": "如果我是你，我会接受那份工作。",
+    "english": "If I were you, I would accept that job offer.",
+    "keywords": ["subjunctive", "if I were", "hypothetical"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "现在完成时 + 时间段",
+    "chinese": "我在这个公司工作已经五年了。",
+    "english": "I have worked at this company for five years.",
+    "keywords": ["present perfect", "for", "duration"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "被动语态",
+    "chinese": "这栋大楼建于 1990 年。",
+    "english": "This building was built in 1990.",
+    "keywords": ["passive voice", "past participle", "was built"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "定语从句 - who",
+    "chinese": "站在门口的那个人是我的英语老师。",
+    "english": "The person who is standing at the door is my English teacher.",
+    "keywords": ["relative clause", "who", "description"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "定语从句 - which",
+    "chinese": "我昨天买的书非常有趣。",
+    "english": "The book which I bought yesterday is very interesting.",
+    "keywords": ["relative clause", "which", "object relative"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "间接引语",
+    "chinese": "她问我下周有没有时间去参加她的生日派对。",
+    "english": "She asked me if I would have time to go to her birthday party the following week.",
+    "keywords": ["reported speech", "if", "tense shift"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "倒装句",
+    "chinese": "直到那时，我才意识到自己犯了一个多严重的错误。",
+    "english": "Not until then did I realize what a serious mistake I had made.",
+    "keywords": ["inversion", "not until", "emphasis"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "It 形式主语",
+    "chinese": "学好英语需要时间和耐心。",
+    "english": "It takes time and patience to learn English well.",
+    "keywords": ["dummy it", "infinitive", "abstract subject"]
+  },
+  {
+    "difficulty": "intermediate",
+    "grammar_point": "比较级 + the more...the more",
+    "chinese": "你越努力，就越幸运。",
+    "english": "The harder you work, the luckier you get.",
+    "keywords": ["double comparative", "the more", "correlation"]
+  }
+]

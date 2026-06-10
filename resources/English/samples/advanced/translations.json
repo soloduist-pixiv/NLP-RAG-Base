@@ -1,0 +1,72 @@
+[
+  {
+    "difficulty": "advanced",
+    "grammar_point": "长主语处理 + 抽象概念英译",
+    "chinese": "在这个信息爆炸的时代，能够筛选出有价值的内容并加以深度思考的能力，比以往任何时候都更加珍贵。",
+    "english": "In this age of information overload, the ability to filter out valuable content and engage in deep reflection is more precious than ever.",
+    "keywords": ["information age", "abstract subject", "filter", "deep reflection"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "无主句处理 + 地道表达",
+    "chinese": "与其临渊羡鱼，不如退而结网。",
+    "english": "It is better to go back and make a net than to stand by the water and long for fish.",
+    "keywords": ["proverb", "abstract comparison", "it is better to"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "排比结构 + 修辞",
+    "chinese": "有些人看书是为了求知，有些人看书是为了消遣，还有些人看书是为了逃避现实。",
+    "english": "Some people read to acquire knowledge, some read for entertainment, and others read to escape from reality.",
+    "keywords": ["parallelism", "some...some...others", "purpose"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "插入语 + 复杂修饰",
+    "chinese": "人工智能，这个曾经只存在于科幻小说中的概念，如今已经深入到我们生活的方方面面。",
+    "english": "Artificial intelligence, a concept that once existed only in science fiction, has now penetrated every aspect of our lives.",
+    "keywords": ["appositive", "relative clause", "present perfect", "penetrated"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "虚拟语气 - 与过去事实相反",
+    "chinese": "要是当初我听了你的劝告，就不会落到今天这个地步了。",
+    "english": "If I had taken your advice back then, I wouldn't have ended up in this situation today.",
+    "keywords": ["third conditional", "if had done", "wouldn't have done"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "习语翻译",
+    "chinese": "他的计划听起来太完美了，让我觉得有点不太靠谱。",
+    "english": "His plan sounded too perfect, which made me think it was too good to be true.",
+    "keywords": ["idiom", "too good to be true", "skepticism"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "正说反译 / 反说正译",
+    "chinese": "直到失去了健康，人们才意识到它的珍贵。",
+    "english": "It is not until people lose their health that they realize how precious it is.",
+    "keywords": ["not until", "emphasis", "health", "irony"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "省略与凝练",
+    "chinese": "言多必失，行多必过。",
+    "english": "He who talks too much is prone to error; he who acts too much is bound to overstep.",
+    "keywords": ["conciseness", "parallel structure", "classical chinese"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "隐喻翻译",
+    "chinese": "他是一个在悬崖边行走的人，每一步都需要格外谨慎。",
+    "english": "He is a man walking on the edge of a cliff, where every step demands extraordinary caution.",
+    "keywords": ["metaphor", "cliff edge", "figurative", "where clause"]
+  },
+  {
+    "difficulty": "advanced",
+    "grammar_point": "四字格处理",
+    "chinese": "他的演讲引经据典、旁征博引，令在场听众叹为观止。",
+    "english": "His speech, rich with classical allusions and wide-ranging references, left the audience in awe.",
+    "keywords": ["four-character idiom", "classical allusions", "left in awe"]
+  }
+]
